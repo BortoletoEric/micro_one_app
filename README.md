@@ -1,16 +1,38 @@
-# micro_one_app
+# Micro One App
 
-A new Flutter project.
+Repositório do projeto Flutter `micro_one_app`.
 
-## Getting Started
+## Estrutura do Projeto
 
-This project is a starting point for a Flutter application.
+Baseado nos arquivos identificados no repositório, a estrutura principal do projeto é a seguinte:
 
-A few resources to get you started if this is your first Flutter project:
+*   **`lib/main.dart`**: Ponto de entrada principal da aplicação Flutter.
+*   **`pubspec.yaml`**: Arquivo de configuração e gerenciamento de dependências do projeto.
+*   **`web/`**: Diretório contendo os recursos para a execução no navegador, incluindo `index.html`, manifesto e ícones de PWA.
+*   **`windows/`**: Diretório com o código nativo em C++ e CMake (como `Runner.rc`, `flutter_window.cpp` e `CMakeLists.txt`) necessário para compilar a aplicação para Windows.
+*   **`test/widget_test.dart`**: Arquivo base para a implementação de testes de interface.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Plataformas Suportadas
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+A estrutura do projeto indica que o aplicativo está configurado para ser compilado nas seguintes plataformas:
+*   **Web**
+*   **Windows (Desktop)** 
+
+## Como Executar (Instruções Padrão Flutter)
+
+Certifique-se de ter o SDK do Flutter instalado no seu ambiente.
+
+1. Baixe as dependências do projeto:
+   ```bash
+   flutter pub get
+   ```
+
+2. Para iniciar a aplicação em um navegador web:
+   ```bash
+   flutter run -d chrome
+   ```
+
+3. Para compilar e executar a aplicação desktop no Windows:
+   ```bash
+   flutter run -d windows
+   ```
